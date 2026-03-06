@@ -388,6 +388,19 @@ export default function App() {
           </Button>
         </Paper>
       </Fade>
+      <Typography
+        variant="caption"
+        sx={{
+          position: "absolute",
+          bottom: 16, //16 significa 16 pixeles desde abajo
+          color: "rgba(255,255,255,0.25)",
+          fontSize: "0.7rem",
+          letterSpacing: 0.5,
+          zIndex: 1,
+        }}
+      >
+        Created by Unidad Informática — CESFAM Marta Ugarte
+      </Typography>
     </Box>
   );
 }
