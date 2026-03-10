@@ -15,7 +15,7 @@ import TimerRoundedIcon from "@mui/icons-material/TimerRounded";
 import VolumeUpRoundedIcon from "@mui/icons-material/VolumeUpRounded";
 import AccessTimeRoundedIcon from "@mui/icons-material/AccessTimeRounded";
 
-const API_BASE = "/api";
+const API_BASE = import.meta.env.VITE_API_BASE || "/api";
 
 interface Estado {
   activo: boolean;
